@@ -1,6 +1,8 @@
 # Version 1.0
 
 * XML Output
+* Automator action
+* Shell-scriptiable interface
 
 # Version 2.0
 
