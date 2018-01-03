@@ -2,7 +2,7 @@
 
 * XML Output
 * Automator action
-* Shell-scriptiable interface
+* Command-line interface
 
 # Version 2.0
 
