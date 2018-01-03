@@ -2,6 +2,6 @@
 
 * XML Output
 * Printable reports
-  * With code
+  * Using NSView
   * ..or XSL-FO 
 
