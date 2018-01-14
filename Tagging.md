@@ -7,3 +7,5 @@ The tagging process involves taking a single monolithic text string and producin
 By convention, we accept any text before the first tag as un-keyed text.
 
 `func generateTags(from : String) -> (text : String, fields : [String : String])`
+
+We use a restricted set of characters to convey tags, usually square and angle brackets.
