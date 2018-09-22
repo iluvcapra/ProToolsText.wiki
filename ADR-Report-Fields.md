@@ -1,20 +1,27 @@
 
-| Tag in Text Export    | entity in .xadr  | Field in FMPXMLRESULT |
-|-----------------------|------------------|-----------------------|
-| PT.Session.Name       | title            | Title                 |
-| Supv                  | supervisor       | Supervisor            |
-| Client                | client           | Client                |
-| Sc                    | scene            | Scene                 |
-| PT.Clip.Start         | start            | Start                 |
-| PT.Clip.Finish        | finish           | Finish                |
-| Ver                   | version          | Version               |
-| QN                    | cue-number       | Cue Number            |
-| Char                  | character-name   | Character Name        |
-| Actor                 | actor-name       | Actor Name            |
-| CN                    | character-number | Character Number      |
-| PT.Clip.Name          | line             | Line                  |
-| R                     | reason           | Reason                |
-| Rq                    | requested-by     | Requested By          |
-| Spot                  | spot             | Spot                  |
-| Note                  | note             | Note                  |
-| Mins                  | time-budget      | Time Budget Mins      |
+| Tag in Text Export    | entity in .xadr  | Field in FMPXMLRESULT | FMP Type  |
+|-----------------------|------------------|-----------------------|-----------|
+| PT.Session.Name       | title            | Title                 | (text)    |
+| Supv                  | supervisor       | Supervisor            | (text)    |
+| Client                | client           | Client                | (text)    |
+| Sc                    | scene            | Scene                 | (text)    |
+| PT.Clip.Start         | start            | Start                 | (text)    |
+| PT.Clip.Finish        | finish           | Finish                | (text)    |
+| Ver                   | version          | Version               | (text)    |
+| Reel                  |                  |                       | (text)    |
+| P                     |                  |                       | (numeric) |
+| QN                    | cue-number       | Cue Number            | (text)    |
+| Char                  | character-name   | Character Name        | (text)    |
+| Actor                 | actor-name       | Actor Name            | (text)    |
+| CN                    | character-number | Character Number      | (numeric) |
+| PT.Clip.Name          | line             | Line                  | (text)    |
+| R                     | reason           | Reason                | (text)    |
+| Rq                    | requested-by     | Requested By          | (text)    |
+| Spot                  | spot             | Spot                  | (text)    |
+| Shot                  |                  |                       | (text)    |      
+| Note                  | note             | Note                  | (text)    |
+| Mins                  | time-budget      | Time Budget Mins      | (numeric) |
+| EFF                   |
+| TV                    |
+| TBW                   |
+| OMIT                  |
