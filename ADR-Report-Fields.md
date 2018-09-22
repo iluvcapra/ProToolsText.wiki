@@ -21,7 +21,7 @@
 | Shot                  |                  |                       | (text)    |      
 | Note                  | note             | Note                  | (text)    |
 | Mins                  | time-budget      | Time Budget Mins      | (numeric) |
-| EFF                   |
-| TV                    |
-| TBW                   |
-| OMIT                  |
+| EFF                   | effort           | Effort                | (text)    |
+| TV                    | tv               | TV                    | (text)    |
+| TBW                   | to-be-written    | To Be Written         | (text)    |
+| OMIT                  | omit             | Omit                  | (text)    |
