@@ -18,7 +18,7 @@
 | R                     | reason           | Reason                | (text)    |
 | Rq                    | requested-by     | Requested By          | (text)    |
 | Spot                  | spot             | Spot                  | (text)    |
-| Shot                  |                  |                       | (text)    |      
+| Shot                  | shot             | Shot                  | (text)    |      
 | Note                  | note             | Note                  | (text)    |
 | Mins                  | time-budget      | Time Budget Mins      | (numeric) |
 | EFF                   | effort           | Effort                | (text)    |
