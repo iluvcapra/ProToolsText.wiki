@@ -1,4 +1,5 @@
-The FileMaker Pro XML export takes specific tags in a text export and maps them into records that are applicable to ADR spotting.
+Certain tags in the export are translated into relevant fields in an .xadr XML output.
+The FileMaker Pro XML export maps these into records that are applicable to ADR spotting.
 
 | Tag in Text Export     | entity in .xadr  | Field in FMPXMLRESULT |
 |------------------------|------------------|-----------------------|
