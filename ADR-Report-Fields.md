@@ -8,8 +8,8 @@
 | PT.Clip.Start         | start            | Start                 | (text)    |
 | PT.Clip.Finish        | finish           | Finish                | (text)    |
 | Ver                   | version          | Version               | (text)    |
-| Reel                  |                  |                       | (text)    |
-| P                     |                  |                       | (numeric) |
+| Reel                  | reel             | Reel                  | (text)    |
+| P                     | priority         | Priority.             | (numeric) |
 | QN                    | cue-number       | Cue Number            | (text)    |
 | Char                  | character-name   | Character Name        | (text)    |
 | Actor                 | actor-name       | Actor Name            | (text)    |
