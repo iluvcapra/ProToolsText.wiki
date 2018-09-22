@@ -1,21 +1,21 @@
 The FileMaker Pro XML export takes specific tags in a text export and maps them into records that are applicable to ADR spotting.
 
-| Tag in Text Export     | Field in FMPXMLRESULT |
-|------------------------|-----------------------|
-|                        | Title                 |
-|                        | Supervisor            |
-|                        | Client                |
-|                        | Scene                 |
-|                        | Cue Number            |
-|                        | Start                 |
-|                        | Finish                |
-|                        | Version               |
-|                        | Character Name        |
-|                        | Actor Name            |
-|                        | Character Number      |
-| PT.Clip.Name           | Line                  |
-|                        | Reason                |
-|                        | Requested By          |
-|                        | Spot                  |
-|                        | Note                  |
-|                        | Time Budget Mins      |
+| Tag in Text Export     | entity in .xadr  | Field in FMPXMLRESULT |
+|------------------------|------------------|-----------------------|
+| (session name)         | title            | Title                 |
+| Supv                   | supervisor       | Supervisor            |
+| Client                 | client           | Client                |
+| Sc                     | scene            | Scene                 |
+| QN                     | cue-number       | Cue Number            |
+| PT.Clip.Start          | start            | Start                 |
+| PT.Clip.Finish         | finish           | Finish                |
+| Ver                    | version          | Version               |
+| Char                   | character-name   | Character Name        |
+| Actor                  | actor-name       | Actor Name            |
+| CN                     | character-number | Character Number      |
+| PT.Clip.Name           | line             | Line                  |
+| R                      | reason           | Reason                |
+| Rq                     | requested-by     | Requested By          |
+| Spot                   | spot             | Spot                  |
+| Note                   | note             | Note                  |
+| Mins                   | time-budget      | Time Budget Mins      |
