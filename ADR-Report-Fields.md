@@ -9,7 +9,7 @@
 | PT.Clip.Finish        | finish           | Finish                | (text)    |
 | Ver                   | version          | Version               | (text)    |
 | Reel                  | reel             | Reel                  | (text)    |
-| P                     | priority         | Priority              | (numeric) |
+| P                     | priority         | Priority              | (numeric, default 1) |
 | QN                    | cue-number       | Cue Number            | (text)    |
 | Char                  | character-name   | Character Name        | (text)    |
 | Actor                 | actor-name       | Actor Name            | (text)    |
