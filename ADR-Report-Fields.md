@@ -25,3 +25,4 @@
 | TV                    | /spotting-notes/title/character/cue/tv               | TV                    | (text)    |
 | TBW                   | /spotting-notes/title/character/cue/to-be-written    | To Be Written         | (text)    |
 | OMIT                  | /spotting-notes/title/character/cue/omit             | Omit                  | (text)    |
+| ADLIB                 | /spotting-notes/title/character/cue/omit             | Adlib                 | (text)     |          
