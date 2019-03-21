@@ -1,5 +1,5 @@
 
-| Tag in Text Export    | entity in .xadr  | Field in FMPXMLRESULT | FMP Type  |
+| Tag in Text Export    | entity in .xrawpttext  | Field in FMPXMLRESULT | FMP Type  |
 |-----------------------|------------------|-----------------------|-----------|
 | PT.Session.Name       | title            | Title                 | (text)    |
 | Supv                  | supervisor       | Supervisor            | (text)    |
