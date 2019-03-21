@@ -1,27 +1,27 @@
 
-| Tag in Text Export    | entity in .xadr  | Field in FMPXMLRESULT | FMP Type  |
-|-----------------------|------------------|-----------------------|-----------|
-| PT.Session.Name       | title            | Title                 | (text)    |
-| Supv                  | supervisor       | Supervisor            | (text)    |
-| Client                | client           | Client                | (text)    |
-| Sc                    | scene            | Scene                 | (text)    |
-| PT.Clip.Start         | start            | Start                 | (text)    |
-| PT.Clip.Finish        | finish           | Finish                | (text)    |
-| Ver                   | version          | Version               | (text)    |
-| Reel                  | reel             | Reel                  | (text)    |
-| P                     | priority         | Priority              | (numeric, default 1) |
-| QN                    | cue-number       | Cue Number            | (text)    |
-| Char                  | character-name   | Character Name        | (text)    |
-| Actor                 | actor-name       | Actor Name            | (text)    |
-| CN                    | character-number | Character Number      | (numeric) |
-| PT.Clip.Name          | line             | Line                  | (text)    |
-| R                     | reason           | Reason                | (text)    |
-| Rq                    | requested-by     | Requested By          | (text)    |
-| Spot                  | spot             | Spot                  | (text)    |
-| Shot                  | shot             | Shot                  | (text)    |      
-| Note                  | note             | Note                  | (text)    |
-| Mins                  | time-budget      | Time Budget Mins      | (numeric) |
-| EFF                   | effort           | Effort                | (text)    |
-| TV                    | tv               | TV                    | (text)    |
-| TBW                   | to-be-written    | To Be Written         | (text)    |
-| OMIT                  | omit             | Omit                  | (text)    |
+| Tag in Text Export    | entity in .spottingdoc       | Field in FMPXMLRESULT | FMP Type  |
+|-----------------------|----------------------------- |-----------------------|-----------|
+| PT.Session.Name       | /spotting-notes/title/title              | Title                 | (text)    |
+| Supv                  | /spotting-notes/title/supervisor       | Supervisor            | (text)    |
+| Client                | /spotting-notes/title/client           | Client                | (text)    |
+| Sc                    | /spotting-notes/title/character/cue/scene            | Scene                 | (text)    |
+| PT.Clip.Start         | /spotting-notes/title/character/cue/start            | Start                 | (text)    |
+| PT.Clip.Finish        | /spotting-notes/title/character/cue/finish           | Finish                | (text)    |
+| Ver                   | /spotting-notes/title/character/cue/version          | Version               | (text)    |
+| Reel                  | /spotting-notes/title/character/cue/reel             | Reel                  | (text)    |
+| P                     | /spotting-notes/title/character/cue/priority         | Priority              | (numeric, default 1) |
+| QN                    | /spotting-notes/title/character/cue/cue-number       | Cue Number            | (text)    |
+| Char                  | /spotting-notes/title/character/name   | Character Name        | (text)    |
+| Actor                 | /spotting-notes/title/character/actor       | Actor Name            | (text)    |
+| CN                    | /spotting-notes/title/character/number | Character Number      | (numeric) |
+| PT.Clip.Name          | /spotting-notes/title/character/cue/line             | Line                  | (text)    |
+| R                     | /spotting-notes/title/character/cue/reason           | Reason                | (text)    |
+| Rq                    | /spotting-notes/title/character/cue/requested-by     | Requested By          | (text)    |
+| Spot                  | /spotting-notes/title/character/cue/spot             | Spot                  | (text)    |
+| Shot                  | /spotting-notes/title/character/cue/shot             | Shot                  | (text)    |      
+| Note                  | /spotting-notes/title/character/cue/note             | Note                  | (text)    |
+| Mins                  | /spotting-notes/title/character/cue/time-budget      | Time Budget Mins      | (numeric) |
+| EFF                   | /spotting-notes/title/character/cue/effort           | Effort                | (text)    |
+| TV                    | /spotting-notes/title/character/cue/tv               | TV                    | (text)    |
+| TBW                   | /spotting-notes/title/character/cue/to-be-written    | To Be Written         | (text)    |
+| OMIT                  | /spotting-notes/title/character/cue/omit             | Omit                  | (text)    |
